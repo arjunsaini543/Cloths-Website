@@ -1,0 +1,175 @@
+.cart-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 20px;
+  animation: fadeIn 0.6s ease-in-out;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.cart-container h2 {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #333;
+  margin-bottom: 30px;
+  animation: slideInTop 0.5s ease;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  animation: fadeInUp 0.5s ease both;
+}
+
+.cart-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+.cart-img:hover {
+  transform: scale(1.05);
+}
+
+.cart-details {
+  flex-grow: 1;
+}
+
+.cart-details h4 {
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+  color: #111;
+}
+
+.cart-details p {
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+.fooditemcounter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.fooditemcounter button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.fooditemcounter button:hover {
+  transform: scale(1.2);
+}
+
+.fooditemcounter img {
+  width: 28px;
+  height: 28px;
+}
+
+.fooditemcounter span {
+  font-size: 1.2rem;
+  min-width: 24px;
+  text-align: center;
+  color: #222;
+  font-weight: 500;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #ddd;
+  margin: 30px 0;
+}
+
+.cart-container h4:last-child {
+  text-align: right;
+  font-size: 1.8rem;
+  color: #444;
+  animation: slideInBottom 0.5s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInTop {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInBottom {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.checkout-button {
+  background-color: #4caf50; /* Green */
+  color: white;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.checkout-button:hover {
+  background-color: #43a047;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.checkout-button:active {
+  transform: scale(0.97);
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.price {
+  place-self: end;
+}

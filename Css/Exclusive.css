@@ -1,0 +1,46 @@
+.exc-main-container {
+  margin-top: 5rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  background: linear-gradient(rgba(255, 182, 193, 0.76), white);
+  margin-left: 3rem;
+  margin-right: 3rem;
+}
+
+.exc-btn {
+  background-color: red;
+  color: #fff;
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+.exc-btn:hover {
+  background-color: green;
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+.exc-text h1 {
+  line-height: 5rem;
+  font-size: 4rem;
+}
+.exc-image {
+  width: 100%;
+}
+@media (max-width: 768px) {
+  .exc-image {
+    max-width: 250px;
+  }
+  .exc-text {
+    padding-top: 1rem;
+    padding-left: 1rem;
+  }
+}

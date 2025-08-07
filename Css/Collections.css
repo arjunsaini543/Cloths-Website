@@ -1,0 +1,39 @@
+.coll-text {
+  text-align: center;
+  margin-top: 6rem;
+}
+.coll-hr {
+  place-self: center;
+  width: 26rem;
+  border-radius: 1rem;
+  height: 4px;
+  background-color: orange;
+}
+.uper-div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 5fr));
+  gap: 2rem;
+  justify-items: center;
+  padding: 2rem;
+  margin-left: 2rem;
+  margin-right: 2rem;
+  background-color: #fff; /* Optional: makes each section stand out */
+}
+.coll-map-div h2 {
+  font-size: 1.1rem;
+  padding-top: 1rem;
+}
+.coll-map-div h5 {
+  display: inline;
+  padding-right: 10px;
+}
+.coll-map-div {
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.26);
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: transform 0.3s ease-in-out;
+}
+.coll-map-div:hover {
+  transform: scale(1.04);
+}

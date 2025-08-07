@@ -1,0 +1,81 @@
+.main-continer {
+  overflow: hidden;
+}
+.men-image {
+  margin-top: 5px;
+  border-radius: 1rem;
+  width: 100%;
+  margin-left: 3rem;
+  margin-right: 3rem;
+  will-change: transform;
+}
+.men-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin-top: 3rem;
+  margin-left: 2.5rem;
+  margin-right: 2.5rem;
+  gap: 2rem;
+  will-change: transform;
+}
+.men-content h6 {
+  display: inline-block;
+  padding-right: 10px;
+}
+.men-content h5 {
+  font-size: 1.2rem;
+}
+.men-content {
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.26);
+  text-align: center;
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+  padding: 1rem;
+  will-change: transform;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+.men-content:hover {
+  transform: scale(1.03);
+}
+.cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background-color: rgba(0, 128, 0, 0.918);
+  border: none;
+  margin-top: 10px;
+  padding: 10px 28px;
+  margin-left: 3.2rem;
+  border-radius: 1rem;
+  font-size: 17px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 550;
+  transition: transform 0.3s ease-in-out;
+  will-change: transform;
+}
+.cart-btn:hover {
+  background-color: green;
+  transform: scale(1.05);
+}
+.add-remove {
+  place-self: center;
+  border-radius: 1rem;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 8rem;
+  margin-top: 5px;
+  padding: 5px 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.add {
+  border: none;
+  background-color: transparent;
+}
+.remove {
+  border: none;
+  background-color: transparent;
+}

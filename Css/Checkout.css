@@ -1,0 +1,149 @@
+.checkout-page {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  background-color: #fdfdfd;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.checkout-page h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+.checkout-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  animation: slideUp 0.5s ease;
+}
+
+.checkout-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  animation: popIn 0.5s ease;
+  transition: transform 0.3s ease;
+}
+
+.checkout-item:hover {
+  transform: scale(1.02);
+}
+
+.checkout-item img {
+  border-radius: 12px;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.checkout-item div {
+  flex-grow: 1;
+}
+
+.checkout-item h5 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.checkout-item p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  padding: 4px 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.remove-btn:hover {
+  background-color: #cc0000;
+}
+
+.checkout-page h4 {
+  text-align: right;
+  font-size: 1.3rem;
+  color: #444;
+  margin-top: 1rem;
+}
+
+button.btn {
+  font-size: 1rem;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 12px;
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button.btn:hover {
+  background-color: #218838;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (max-width: 600px) {
+  .checkout-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .checkout-item img {
+    width: 100%;
+    height: auto;
+  }
+
+  button.btn {
+    width: 100%;
+  }
+}

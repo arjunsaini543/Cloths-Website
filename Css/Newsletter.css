@@ -1,0 +1,49 @@
+.news-container {
+  background: linear-gradient(rgba(255, 182, 193, 0.76), white);
+  height: 60vh;
+  margin-left: 3rem;
+  margin-right: 3rem;
+  margin-top: 5rem;
+  border-radius: 1rem;
+  margin-bottom: 5rem;
+}
+.news-text {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+.news-text h1 {
+  padding-top: 4rem;
+}
+.input-button {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin: 2rem auto;
+}
+
+.input-button input {
+  width: 100%;
+  border: 1px solid #888;
+  border-radius: 10rem;
+  padding: 10px 90px 10px 20px; /* Leave space for button on the right */
+  font-size: 16px;
+  outline: none;
+}
+
+.input-button button {
+  position: absolute;
+  right: 1px;
+  top: 50%;
+  transform: translateY(-50%) scale(1);
+  padding: 10px 20px;
+  border-radius: 10rem;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.input-button button:hover {
+  transform: translateY(-50%) scale(1.1);
+}
