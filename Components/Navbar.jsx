@@ -68,9 +68,6 @@ const Navbar = () => {
                   <span className="cart-count">{cartamount()}</span>
                 </h4>
               </Link>
-              <button onClick={() => setDarkMode(!darkMode)}>
-                {darkMode ? "☀️ Light" : "🌙 Dark"}
-              </button>
             </div>
           </div>
         </div>
