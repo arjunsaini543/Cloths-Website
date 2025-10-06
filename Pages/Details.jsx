@@ -51,7 +51,7 @@ const Details = () => {
 
         <div className="right">
           <div className="details-product-img">
-            <img src={product.image} alt="Main product" />
+            <img className="right-img" src={product.image} alt="Main product" />
           </div>
 
           <div className="details-product-text">
